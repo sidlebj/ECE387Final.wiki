@@ -13,6 +13,8 @@
 
 
 ## Introduction  
+Here is a link to the video demo: https://youtu.be/yI6-dfwmiuo
+
 This prototype lightsaber soundboard includes high-quality and customizable sound and high quality sensor technology. Not to mention higher speaker quality, this project is a vast improvement over store-bought low quality lightsabers.
 
 ## Background 
