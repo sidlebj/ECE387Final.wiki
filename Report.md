@@ -22,9 +22,8 @@ Hasbro makes their lightsabers with low-tech clash and swing sensors that cannot
 
 ## Equipment
 ![alt text][logo]
-
-[logo]: https://github.com/sidlebj/ECE387Final/images/whole.png "Whole System"
 [logo]: https://github.com/sidlebj/ECE387Final/images/soundboard.png "Sound Board"
+![alt text][logo]
 [logo]: https://github.com/sidlebj/ECE387Final/images/chips.png "Arduino and MPU6050"
   * Arduino Pro Mini 3.3V 8MHz
   * Adafruit FX Sound Board
