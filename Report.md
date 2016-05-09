@@ -22,9 +22,9 @@ Hasbro makes their lightsabers with low-tech clash and swing sensors that cannot
 
 ## Equipment
 ![alt text][logo]
-[logo]: https://github.com/sidlebj/ECE387Final/images/soundboard.png "Sound Board"
+[logo]: https://github.com/sidlebj/ECE387Final/images/soundboard.jpg "Sound Board"
 ![alt text][logo]
-[logo]: https://github.com/sidlebj/ECE387Final/images/chips.png "Arduino and MPU6050"
+[logo]: https://github.com/sidlebj/ECE387Final/images/chips.jpg "Arduino and MPU6050"
   * Arduino Pro Mini 3.3V 8MHz
   * Adafruit FX Sound Board
   * MPU6050 Accelerometer
@@ -38,7 +38,7 @@ Hasbro makes their lightsabers with low-tech clash and swing sensors that cannot
 ## Procedure
 ![alt text][logo]
 
-[logo]: https://github.com/sidlebj/ECE387Final/images/whole.png "Whole System"
+[logo]: https://github.com/sidlebj/ECE387Final/images/whole.jpg "Whole System"
  To make this exact circuit, use the following pins:
 ```
 Arduino     MPU6050     Sound Board     Other  
