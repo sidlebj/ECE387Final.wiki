@@ -59,8 +59,8 @@ You can connect the Adafruit Sound Board to your computer via micro-usb and uplo
   *T04RAND1.wav
 ## Code Explanation
 I started with the MPU6050 demo sketch example, but added all the rest of the code other than reading the accelerometer raw data. There are two overarching states to the system: on and off. The off state doesnt necessarily mean the system is off, its just pretending that the lightsaber is off, so it doesnt make any noise. It keeps track of this in the "on" boolean. At this point, it listens for push button input:
-
-```//drive the on button
+```
+//drive the on button
     if(digitalRead(button) == LOW){
         on = !on;
         //turn on sound
@@ -72,8 +72,8 @@ I started with the MPU6050 demo sketch example, but added all the rest of the co
 and sends a GND signal to pin 0 of the soundboard to trigger the start sound.
 
 While the saber is on, it'll listen to the accelerometer and wait for the acceleration to reach the threshold for playing a swing or a clash sound:
-
-```//drive swing/clash sensor
+```
+//drive swing/clash sensor
       if(abs(ax) > 30000 || abs(ay) > 30000 || 
       abs(az) > 30000){
         digitalWrite(hum, HIGH);
@@ -92,8 +92,8 @@ While the saber is on, it'll listen to the accelerometer and wait for the accele
       }
 ```
 Finally, it'll listen for another signal from the push button to start the shutdown sequence:
-
-```//drive the off button
+```
+//drive the off button
       if(digitalRead(button) == LOW){
         on = !on;
         digitalWrite(hum, HIGH);
