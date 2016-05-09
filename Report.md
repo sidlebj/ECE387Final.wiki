@@ -20,15 +20,15 @@ Hasbro makes their lightsabers with low-tech clash and swing sensors that cannot
 
 ## Equipment
 
-  *Arduino Pro Mini 3.3V 8MHz
-  *Adafruit FX Sound Board
-  *MPU6050 Accelerometer
-  *100 Ohm Resistor
-  *4.7kOhm Resistor
-  *LED
-  *Push Button
-  *Wires
-  *Speaker
+  * Arduino Pro Mini 3.3V 8MHz
+  * Adafruit FX Sound Board
+  * MPU6050 Accelerometer
+  * 100 Ohm Resistor
+  * 4.7kOhm Resistor
+  * LED
+  * Push Button
+  * Wires
+  * Speaker
 ## Procedure
  
 ## Code Explanation
