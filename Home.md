@@ -1,5 +1,5 @@
 ## Arduino Lightsaber Soundboard
-Herein lies guidance on creating your own lightsaber soundboard. 
+Herein lies guidance on creating your own lightsaber soundboard.  
   -Brandon Sidle, Creator
 ###Contents
 1. [Introduction](https://github.com/sidlebj/ECE387Final/wiki/Report#introduction)  
