@@ -12,21 +12,21 @@
 
 
 
-# Introduction  
+## Introduction  
 
 
-# Background 
+## Background 
 
-# Equipment
+## Equipment
 
-# Procedure
+## Procedure
  
-# Code Explanation
+## Code Explanation
 
-# Results
+## Results
 
-# Conclusion  
+## Conclusion  
  
 
-# Resources   
+## Resources   
 
