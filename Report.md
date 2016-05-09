@@ -35,6 +35,8 @@ Hasbro makes their lightsabers with low-tech clash and swing sensors that cannot
 
 ## Procedure
 ![](https://github.com/sidlebj/ECE387Final/blob/master/images/whole.JPG)
+
+To create this exact circuit, use the following pins:
 ```
 Arduino     MPU6050     Sound Board     Other  
 VCC         VCC         Vin
