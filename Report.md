@@ -21,8 +21,8 @@ This prototype lightsaber soundboard includes high-quality and customizable soun
 Hasbro makes their lightsabers with low-tech clash and swing sensors that cannot be adjusted for sensitivity, and do not have programmable soundboards. This is how they keep their prices low, as well as with high volume manufacturing and cheaper, plastic hilts and cheaper speakers. This project was intended to give a lightsaber solution that is completely customizable and higher quality than Walmart lightsabers and to bridge the gap between ultra-high quality lightsabers and economy lightsaber toys in terms of price.
 
 ## Equipment
-![](https://github.com/sidlebj/ECE387Final/images/soundboard.jpg)
-![](https://github.com/sidlebj/ECE387Final/images/chips.jpg)
+![](https://github.com/sidlebj/ECE387Final/blob/master/images/chips.JPG)
+![](https://github.com/sidlebj/ECE387Final/blob/master/images/soundboard.JPG)
   * Arduino Pro Mini 3.3V 8MHz
   * Adafruit FX Sound Board
   * MPU6050 Accelerometer
@@ -34,10 +34,7 @@ Hasbro makes their lightsabers with low-tech clash and swing sensors that cannot
   * Speaker
 
 ## Procedure
-![alt text][logo]
-
-[logo]: https://github.com/sidlebj/ECE387Final/tree/master/images/images/whole.jpg "Whole System"
- To make this exact circuit, use the following pins:
+![](https://github.com/sidlebj/ECE387Final/blob/master/images/whole.JPG)
 ```
 Arduino     MPU6050     Sound Board     Other  
 VCC         VCC         Vin
