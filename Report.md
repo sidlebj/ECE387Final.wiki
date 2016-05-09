@@ -32,7 +32,7 @@ Hasbro makes their lightsabers with low-tech clash and swing sensors that cannot
 
 ## Procedure
  To make this exact circuit, use the following pins:
-
+```
 Arduino     MPU6050     Sound Board     Other  
 VCC         VCC         Vin
 GND         GND         Gnd
@@ -45,22 +45,22 @@ D8                                      PushButton
 D9                                      LED
 A4          SDA
 A5          SCL
-
+```
 With the Adafruit Sound Board I bought, you have to use a 3.5mm audio jack for your speaker, but there is an option for a Sound Board that uses an 8ohm speaker. For that, solder your speaker to the Line Out pins on the board.
 
 You can connect the Adafruit Sound Board to your computer via micro-usb and upload your sound files to the chip. The chip only accepts .wav and .ogg files and has a special naming convention for the files. My files are named as follows:
-  -T00.wav (startup sound)
-  -T01HOLDL.wav (humming sound stays on as long as it receives a GND signal)
-  -T02.wav (shutdown sound)
-  -T03RAND0.wav (three different clash sounds are played randomly)
-  -T03RAND1.wav
-  -T03RAND2.wav
-  -T04RAND0.wav (randomly played swing sounds)
-  -T04RAND1.wav
+  *T00.wav (startup sound)
+  *T01HOLDL.wav (humming sound stays on as long as it receives a GND signal)
+  *T02.wav (shutdown sound)
+  *T03RAND0.wav (three different clash sounds are played randomly)
+  *T03RAND1.wav
+  *T03RAND2.wav
+  *T04RAND0.wav (randomly played swing sounds)
+  *T04RAND1.wav
 ## Code Explanation
 I started with the MPU6050 demo sketch example, but added all the rest of the code other than reading the accelerometer raw data. There are two overarching states to the system: on and off. The off state doesnt necessarily mean the system is off, its just pretending that the lightsaber is off, so it doesnt make any noise. It keeps track of this in the "on" boolean. At this point, it listens for push button input:
 
-//drive the on button
+```//drive the on button
     if(digitalRead(button) == LOW){
         on = !on;
         //turn on sound
@@ -68,12 +68,12 @@ I started with the MPU6050 demo sketch example, but added all the rest of the co
         delay(25);
         digitalWrite(turnon, HIGH);
       }
-
+```
 and sends a GND signal to pin 0 of the soundboard to trigger the start sound.
 
 While the saber is on, it'll listen to the accelerometer and wait for the acceleration to reach the threshold for playing a swing or a clash sound:
 
-//drive swing/clash sensor
+```//drive swing/clash sensor
       if(abs(ax) > 30000 || abs(ay) > 30000 || 
       abs(az) > 30000){
         digitalWrite(hum, HIGH);
@@ -90,10 +90,10 @@ While the saber is on, it'll listen to the accelerometer and wait for the accele
         delay(25);
         digitalWrite(swing, HIGH);
       }
-
+```
 Finally, it'll listen for another signal from the push button to start the shutdown sequence:
 
-//drive the off button
+```//drive the off button
       if(digitalRead(button) == LOW){
         on = !on;
         digitalWrite(hum, HIGH);
@@ -107,7 +107,7 @@ Finally, it'll listen for another signal from the push button to start the shutd
       digitalWrite(led, LOW);
       digitalWrite(hum, HIGH);
     }
-
+```
 and make sure the humming sound doesn't play when the saber is in the off state.
 
 Those are the main segments of my added code. Reading from the MPU6050 was handled by the library attached, which was super helpful and easy to use.
